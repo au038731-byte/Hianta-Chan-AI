@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            min-height:100vh;
+            margin:0;
+           background-color:#9caf88;
+        }
+        .card{
+            background-color: #f7f5cf;
+            color:black;
+            box-sizing: border-box;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px burlywood;
+            padding: 30px;
+        }
+        h1{
+            color: #e5402c;
+            font-size: 40px;
+        }
+        h2{
+            font-size: 20px;
+        }
+        .image img{
+            width: 100%;
+            height: 100%;
+ object-fit: cover;
+ border-radius: 50%;
+ display: flex;
+ margin:auto;
+        }
+        .image{
+            width: 120px;
+            height: 120px;
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+     <div class="card">
+    <div class="image">
+        <img src="images/ab.jpg" alt="image">
+    </div>
+        <h1>Welcome!</h1>
+        <h2>My first tiny challange By Hinata-chan.</h2>
+        <input type="text" id="name" palceholde="Enter your name">Name
+        <label for="Name"></label>
+        <br><br>
+
+        <input type="radio" name="gender">Male
+
+        <input type="radio" name="gender">Female
+        <br><br>
+
+        <input type="text" id="email" placeholder=" Enter your Email">Email
+        <br><br>
+        <input type="password" id="password" placeholder="Enter youe Password">password
+        <br><br>
+        <button type="button" onclick="login()">Create Profile</button>
+        <p id="message"></p>
+     </div>
+
+    </div>
+    <script>
+        function login(){
+
+            let correctEmail="admin";
+            let correctPassword="0000";
+
+            let email=document.getElementById("email").value;
+            let password=document.getElementById("password").value;
+
+            if(email==correctEmail && password==correctPassword){
+                window.location.href="home.html";
+            }else{
+                document.getElementById("message").innerText="Invalid Email or Passwrod!";
+            }
+        }
+    </script>
+
+    
+</body>
+</html>
